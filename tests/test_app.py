@@ -196,6 +196,14 @@ class RoutesTest(unittest.TestCase):
         self.assertEqual(page.status_code, 200)
         self.assertEqual(api.call_count, 1)
 
+    def test_session_cookie_is_secure_and_same_site_lax(self):
+        app.config["WTF_CSRF_ENABLED"] = True
+        page = self.client.get("/")
+        cookie = page.headers["Set-Cookie"]
+        self.assertIn("Secure", cookie)
+        self.assertIn("HttpOnly", cookie)
+        self.assertIn("SameSite=Lax", cookie)
+
     def test_lookup_page_renders(self):
         page = self.client.get("/")
         self.assertEqual(page.status_code, 200)
