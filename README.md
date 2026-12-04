@@ -37,6 +37,8 @@ venv/bin/flask --app groover run
 
 Then open http://127.0.0.1:5000.
 
+The session cookie is marked `Secure`. If the lookup form rejects its CSRF token over plain HTTP, add `SESSION_COOKIE_SECURE=false` to `.env`.
+
 ## Lyrics and album art
 
 - **Lyrics:** no key needed. Groover searches [LRCLIB](https://lrclib.net), which is free and asks clients to name themselves in the `User-Agent` header. Its lyrics come from its users, not from publishers. Groover only uses them in memory to find a song's vector, and never shows or stores them.
