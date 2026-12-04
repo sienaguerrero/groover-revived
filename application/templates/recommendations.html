@@ -12,7 +12,7 @@
           {% for song in rec.get_recommendations() %}
             <div id="div-{{loop.index}}" class="overlay-box container" style="display:none;">
               <div class="image-preview">
-                <img src='{{ song["image_url"] }}' class="image">
+                <img src='{{ song["image_url"] }}' class="image" alt="">
                 {% if song["preview_url"] %}
                   <audio controls src='{{ song["preview_url"] }}'></audio>
                 {% endif %}
@@ -32,7 +32,7 @@
       </div>
       <div class="container header">
         <a href = "/" id="title">
-          <img class="headphones" src="{{ url_for('static', filename='headphones.png')+'?v=1' }}">
+          <img class="headphones" src="{{ url_for('static', filename='headphones.png')+'?v=1' }}" alt="">
           <h1>Groover</h1></a>
         <a href="/"><button class="again">&#x21BB; Groove Again!</button></a>
       </div>
@@ -41,7 +41,7 @@
 
         <div class="container req-album">
           {% if rec.get_album_image_url() %}
-          <img src="{{ rec.get_album_image_url() }}" />
+          <img src="{{ rec.get_album_image_url() }}" alt="" />
           {% endif %}
         </div>
 
@@ -64,7 +64,7 @@
             {% for song in rec.get_recommendations() %}
                 <div class="recs">
                   <button onclick="on('div-{{loop.index}}')" class="image-button">
-                    <img src='{{ song["image_url"] }}' class="image">
+                    <img src='{{ song["image_url"] }}' class="image" alt="">
                     <div class="overlay">
                       <div class="text"><p><b>{{ song['name'] }} </b><br>by {{ song['artist'] }}</p>
                       </div>
