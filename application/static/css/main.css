@@ -196,3 +196,19 @@ h2 {
     height: 26px;
   }
 }
+
+@media (max-width: 440px) {
+    .search {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+
+    .submit {
+        margin-top: 0;
+    }
+
+    input {
+        margin-left: 0;
+    }
+}
