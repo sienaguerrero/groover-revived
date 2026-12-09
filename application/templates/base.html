@@ -8,6 +8,11 @@
         {% else %}
             <title>Groover</title>
         {% endif %}
+        <meta property="og:title" content="{% if title %}{{ title }} - Groover{% else %}Groover{% endif %}">
+        <meta property="og:description" content="Type a song and its artist, and Groover recommends 20 songs with similar lyrics.">
+        <meta property="og:site_name" content="Groover">
+        <meta property="og:type" content="website">
+        <meta name="twitter:card" content="summary">
         <link href="https://fonts.googleapis.com/css?family=Lato:400,700|Raleway:700" rel="stylesheet">
         <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎶</text></svg>">
 
