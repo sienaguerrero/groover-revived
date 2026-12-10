@@ -9,7 +9,7 @@
             <title>Groover</title>
         {% endif %}
         <link href="https://fonts.googleapis.com/css?family=Lato:400,700|Raleway:700" rel="stylesheet">
-        <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎶</text></svg>">
+        <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
 
         {% block head %}
             <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css')+'?v=2' }}">
