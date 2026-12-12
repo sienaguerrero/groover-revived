@@ -35,7 +35,15 @@ venv/bin/python -m nltk.downloader punkt_tab
 venv/bin/flask --app groover run
 ```
 
-Then open http://127.0.0.1:5000.
+Then open http://127.0.0.1:5000. On a Mac, AirPlay Receiver also uses port 5000, so add `--port 5059` if the page doesn't load.
+
+To restart the server each time you save a Python file, run it in debug mode:
+
+```bash
+venv/bin/flask --app groover run --debug --port 5059
+```
+
+Template changes don't need a restart. Either way, refresh the page to see the change. The app starts offline, but looking up a song needs a connection because the lyrics come from LRCLIB.
 
 The session cookie is marked `Secure`. If the lookup form rejects its CSRF token over plain HTTP, add `SESSION_COOKIE_SECURE=false` to `.env`.
 
