@@ -23,3 +23,10 @@ p {
 .ruby {
   width: 50%;
 }
+
+@media (max-width: 440px) {
+  .about {
+    flex-direction: column;
+    width: 100%;
+  }
+}
