@@ -200,3 +200,67 @@ p #full-overlay-content {
 .model-note a {
   color: white;
 }
+
+@media (max-width: 440px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .headphones {
+    height: 34px;
+  }
+
+  #title {
+    margin: 16px 4px;
+  }
+
+  .again {
+    width: auto;
+    margin: 12px 4px;
+    padding: 11px 10px;
+  }
+
+  .request {
+    flex-direction: column;
+  }
+
+  .request p {
+    margin: 6px 0;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .req-album {
+    margin: 8px 0;
+  }
+
+  .request img {
+    width: 140px;
+    height: auto;
+  }
+
+  #full-overlay-content {
+    width: 86%;
+    height: auto;
+    max-height: 86%;
+    overflow-y: auto;
+  }
+
+  .overlay-box {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .image-preview {
+    flex-shrink: 0;
+    width: 70%;
+    margin: 24px 0 0;
+  }
+
+  .overlay-box p {
+    margin: 16px 0 24px;
+    padding: 0 20px;
+    text-align: center;
+    white-space: normal;
+  }
+}
