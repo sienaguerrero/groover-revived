@@ -20,10 +20,10 @@ redis==8.2.0
 regex==2026.12.10
 requests==2.34.2
 scipy==1.18.1
-smart_open==10.0.4
+smart_open==10.0.5
 spotipy==2.26.0
-tqdm==4.70.1
-urllib3==2.8.0
+tqdm==4.70.2
+urllib3==2.8.1
 Werkzeug==3.1.9
 wrapt==2.5.2
 WTForms==3.3.2
